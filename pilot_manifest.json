@@ -1,0 +1,63 @@
+{
+  "title": "Biscuit and the Lost Squeak",
+  "runtime_seconds": 170,
+  "scenes": [
+    {
+      "file": "scene-01-open-window.png",
+      "duration_seconds": 12
+    },
+    {
+      "file": "scene-02-city-trees.png",
+      "duration_seconds": 11
+    },
+    {
+      "file": "scene-03-crosswalk-red.png",
+      "duration_seconds": 13
+    },
+    {
+      "file": "scene-04-crosswalk-green.png",
+      "duration_seconds": 13
+    },
+    {
+      "file": "scene-05-spark-fire-station.png",
+      "duration_seconds": 14
+    },
+    {
+      "file": "scene-06-secret-garden.png",
+      "duration_seconds": 15
+    },
+    {
+      "file": "scene-07-lost-squeak.png",
+      "duration_seconds": 11
+    },
+    {
+      "file": "scene-08-cafe-search.png",
+      "duration_seconds": 11
+    },
+    {
+      "file": "scene-09-construction-search.png",
+      "duration_seconds": 11
+    },
+    {
+      "file": "scene-10-ball-rolling.png",
+      "duration_seconds": 12
+    },
+    {
+      "file": "scene-11-mr-lee-ball.png",
+      "duration_seconds": 11
+    },
+    {
+      "file": "scene-12-squeak-reunion.png",
+      "duration_seconds": 11
+    },
+    {
+      "file": "scene-13-park-storytime.png",
+      "duration_seconds": 14
+    },
+    {
+      "file": "scene-14-end-card.png",
+      "duration_seconds": 11
+    }
+  ],
+  "narration": "<speak>\n<prosody rate=\"90%\">\nThis is Biscuit. Small dog. Big bandana. And today, the city.\n<break time=\"1500ms\"/>\nSomething smells like everything.\n<break time=\"1200ms\"/>\nThe city is loud. Tall. And full of legs wearing jeans.\n<break time=\"1200ms\"/>\nThe trees here don't have leaves. They have windows.\n<break time=\"2000ms\"/>\n\nFirst time with the big light, explorer?\n<break time=\"800ms\"/>\nIs it always this loud?\n<break time=\"800ms\"/>\nOnly when it's awake. Adventure rule number one:\nlook left, look right, and don't argue with pigeons.\n<break time=\"2000ms\"/>\n\nYou made it! My job is to look brave and keep morale high.\n<break time=\"800ms\"/>\nAre you brave?\n<break time=\"800ms\"/>\nAfter breakfast.\n<break time=\"1200ms\"/>\nSpark showed Biscuit the city's secret, a quiet garden behind a busy street.\n<break time=\"1200ms\"/>\nIt's like a park wearing a city coat.\n<break time=\"2000ms\"/>\n\nMy squeaky ball stopped squeaking. It fell out!\n<break time=\"1200ms\"/>\nAdventure rule number three. Balls don't know about traffic!\n<break time=\"1200ms\"/>\nLooking for this? It rode one stop. Brave ball. Reckless ball.\n<break time=\"1200ms\"/>\nMy compass!\n<break time=\"2000ms\"/>\n\nBiscuit didn't make the city smaller today.\n<break time=\"1200ms\"/>\nI made my courage bigger.\n<break time=\"1500ms\"/>\nWhat adventure will you choose next?\n</prosody>\n</speak>"
+}
